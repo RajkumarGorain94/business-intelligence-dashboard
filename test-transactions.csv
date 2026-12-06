@@ -1,0 +1,4 @@
+Transaction,Customer,Date,Amount,Status
+TR-3001,Rahul Das,05 Dec 2026,15000,Completed
+TR-3002,Priya Roy,05 Dec 2026,8500,Pending
+TR-3003,Amit Sen,05 Dec 2026,12000,Completed
